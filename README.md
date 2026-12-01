@@ -176,6 +176,39 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - ⏱️ **Duración estimada**: 60 min.
 
+
+### Capítulo 5. Programación en PL/pgSQL y Automatización
+
+#### [Práctica 5.1. Desarrollo de Functions y Procedures en PL/pgSQL](Capitulo05/Practica5-1/README.md)
+
+  - **Descripción**: Desarrollar functions y procedures en PL/pgSQL aplicados al ciclo de pedidos de la empresa, conservando los datos del capítulo 4.
+
+  - ⏱️ **Duración estimada**: [XX] min.
+
+#### [Práctica 5.2. Manejo de Excepciones, Cursores y Procesamiento de Datos](Capitulo05/Practica5-2/README.md)
+
+  - **Descripción**: Aplicar manejo de excepciones, cursores y procesamiento de datos al ciclo de pedidos de la empresa.
+
+  - ⏱️ **Duración estimada**: [XX] min.
+
+#### [Práctica 5.3. Implementación de Triggers y Auditoría Automática](Capitulo05/Practica5-3/README.md)
+
+  - **Descripción**: Implementar triggers y auditoría automática sobre el ciclo de pedidos de la empresa.
+
+  - ⏱️ **Duración estimada**: [XX] min.
+
+#### [Práctica 5.4. Control de cambios mediante Event Triggers](Capitulo05/Practica5-4/README.md)
+
+  - **Descripción**: Controlar cambios estructurales mediante event triggers en la base del curso.
+
+  - ⏱️ **Duración estimada**: [XX] min.
+
+#### [Práctica 5.5. Implementación de Vistas y Vistas Materializadas para Reportes](Capitulo05/Practica5-5/README.md)
+
+  - **Descripción**: Implementar vistas y vistas materializadas para generar reportes reproducibles del ciclo de pedidos.
+
+  - ⏱️ **Duración estimada**: [XX] min.
+
 ---
 
 ## 📬 **Contacto y más información**
