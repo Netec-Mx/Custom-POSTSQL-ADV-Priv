@@ -209,6 +209,32 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - ⏱️ **Duración estimada**: 60 min.
 
+### Capítulo 6. Optimización de Consultas
+
+#### [Práctica 6.1. Análisis de Planes de Ejecución con EXPLAIN ANALYZE](Capitulo06/Practica6-1/README.md)
+
+  - **Descripción**: Interpretar costos, cardinalidad, tiempos y buffers de los planes de ejecución para detectar cuellos de botella.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 6.2. Optimización mediante estrategias de escaneo y Join](Capitulo06/Practica6-2/README.md)
+
+  - **Descripción**: Comparar estrategias de escaneo y algoritmos de JOIN según la selectividad, los índices y los recursos disponibles.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 6.3. Implementación de índices especializados GIN y GIST](Capitulo06/Practica6-3/README.md)
+
+  - **Descripción**: Implementar índices GIN y GiST y medir su efecto en búsquedas complejas.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 6.4. Optimización de consultas análiticas y reportes](Capitulo06/Practica6-4/README.md)
+
+  - **Descripción**: Construir reportes con CTE y funciones de ventana y contrastar su rendimiento y exactitud.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
 ---
 
 ## 📬 **Contacto y más información**
