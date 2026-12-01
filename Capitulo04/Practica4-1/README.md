@@ -20,7 +20,7 @@ flowchart LR
 ```
 
 ## Duración aproximada
-60 minutos, ampliables para implementar componentes de infraestructura en un entorno aislado.
+25 minutos, ampliables para implementar componentes de infraestructura en un entorno aislado.
 
 ## Requisitos y preparación
 - Haber completado las prácticas correspondientes de los capítulos 1, 2 y 3.

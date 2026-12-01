@@ -23,7 +23,7 @@ sequenceDiagram
 ```
 
 ## Duración aproximada
-70 minutos.
+30 minutos.
 
 ## Requisitos y preparación
 - Haber completado el laboratorio de instalación y disponer del servicio `debian-pg` saludable en Docker Compose.

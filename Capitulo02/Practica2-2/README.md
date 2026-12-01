@@ -22,7 +22,7 @@ flowchart LR
 ```
 
 ## Duración aproximada
-65 minutos.
+30 minutos.
 
 ## Requisitos y preparación
 - Haber completado el laboratorio de instalación y disponer del servicio `debian-pg` saludable en Docker Compose.

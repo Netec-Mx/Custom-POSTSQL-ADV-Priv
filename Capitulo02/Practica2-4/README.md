@@ -24,7 +24,7 @@ flowchart LR
 
 ## Duración aproximada
 
-70 minutos.
+45 minutos.
 
 ## Requisitos y preparación
 

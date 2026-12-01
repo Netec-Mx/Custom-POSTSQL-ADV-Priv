@@ -20,7 +20,7 @@ flowchart LR
 ```
 
 ## Duración aproximada
-65 minutos.
+45 minutos.
 
 ## Requisitos y preparación
 - PostgreSQL 18 y Docker Compose; servicio `debian-pg` en ejecución.

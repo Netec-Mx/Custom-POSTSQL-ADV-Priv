@@ -56,25 +56,25 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - **Descripción**: Identificar el efecto de MVCC sobre lecturas concurrentes, reproducir lecturas en READ COMMITTED y REPEATABLE READ, y detectar un bloqueo y su sesión responsable.
 
-  - ⏱️ **Duración estimada**: 70 min.
+  - ⏱️ **Duración estimada**: 30 min.
 
 #### [Práctica 2.2. Monitoreo de Bloqueos y Mantenimiento Preventivo](Capitulo02/Practica2-2/README.md)
 
   - **Descripción**: Monitorear bloqueos, distinguir VACUUM, ANALYZE y VACUUM FULL, medir filas obsoletas e identificar parámetros de autovacuum.
 
-  - ⏱️ **Duración estimada**: 65 min.
+  - ⏱️ **Duración estimada**: 30 min.
 
 #### [Práctica 2.3. Administración de Índices y Optimización de Acceso a Datos](Capitulo02/Practica2-3/README.md)
 
   - **Descripción**: Crear índices para filtros y rangos, comparar planes con EXPLAIN (ANALYZE, BUFFERS) y explicar sus costos de lectura, escritura y mantenimiento.
 
-  - ⏱️ **Duración estimada**: 60 min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 #### [Práctica 2.4. Implementación de Respaldos con pg_basebackup](Capitulo02/Practica2-4/README.md)
 
   - **Descripción**: Crear una copia física base del clúster en formato plano y tar, verificar su integridad y diferenciarla de la copia lógica y del PITR completo.
 
-  - ⏱️ **Duración estimada**: 70 min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 #### [Práctica 2.5. Configuración de pgBackRest](Capitulo02/Practica2-5/README.md)
 
@@ -86,13 +86,13 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - **Descripción**: Explicar el papel del servidor central de respaldos, preparar un inventario de instancias y parámetros, y ejecutar validaciones de Barman cuando esté instalado.
 
-  - ⏱️ **Duración estimada**: 55 min.
+  - ⏱️ **Duración estimada**: 60 min.
 
 #### [Práctica 2.7. Simulación de recuperación ante desastres](Capitulo02/Practica2-7/README.md)
 
   - **Descripción**: Definir RPO y RTO en un escenario de interrupción, ejecutar una restauración lógica aislada y diseñar un simulacro físico con PITR.
 
-  - ⏱️ **Duración estimada**: 65 min.
+  - ⏱️ **Duración estimada**: 60 min.
 
 ### Capítulo 3. Análisis de I/O, estadísticas y optimización de PostgreSQL
 
@@ -100,7 +100,7 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - **Descripción**: Medir lecturas físicas y aciertos de caché de una tabla, interpretar contadores acumulados de I/O y relacionar el acceso a disco con decisiones de optimización.
 
-  - ⏱️ **Duración estimada**: 65 min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 #### [Práctica 3.2. Análisis de Estadísticas con ANALYZE](Capitulo03/Practica3-2/README.md)
 
@@ -112,19 +112,19 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - **Descripción**: Comparar accesos secuenciales e indexados, medir costos, tiempos, filas y buffers, y justificar una optimización basada en evidencias.
 
-  - ⏱️ **Duración estimada**: 70 min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 #### [Práctica 3.4. Optimización de Parámetros para Cargas OLTP](Capitulo03/Practica3-4/README.md)
 
   - **Descripción**: Evaluar el efecto de synchronous_commit y statement_timeout en transacciones cortas y comparar latencias y throughput, documentando el riesgo de durabilidad.
 
-  - ⏱️ **Duración estimada**: 65 min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 #### [Práctica 3.5. Optimización de Parámetros para Cargas OLAP](Capitulo03/Practica3-5/README.md)
 
   - **Descripción**: Medir planes de agregación y ordenación con distintos valores de work_mem, identificar ordenaciones en disco y explicar los límites del paralelismo.
 
-  - ⏱️ **Duración estimada**: 75 min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 ### Capítulo 4. WAL, replicación y alta disponibilidad de PostgreSQL
 
@@ -132,25 +132,25 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - **Descripción**: Comprobar el funcionamiento del WAL y diseñar un archivado seguro.
 
-  - ⏱️ **Duración estimada**: 60 min.
+  - ⏱️ **Duración estimada**: 25 min.
 
 #### [Práctica 4.2. Replicación física con streaming](Capitulo04/Practica4-2/README.md)
 
   - **Descripción**: Reconocer el primario y preparar una réplica física sin alterar el clúster del curso.
 
-  - ⏱️ **Duración estimada**: 60 min.
+  - ⏱️ **Duración estimada**: 35 min.
 
 #### [Práctica 4.3. Replicación lógica](Capitulo04/Practica4-3/README.md)
 
   - **Descripción**: Definir una publicación lógica de datos comerciales y evaluar su alcance.
 
-  - ⏱️ **Duración estimada**: 60 min.
+  - ⏱️ **Duración estimada**: 35 min.
 
 #### [Práctica 4.4. Recuperación a un punto en el tiempo (PITR)](Capitulo04/Practica4-4/README.md)
 
   - **Descripción**: Planificar una recuperación histórica a partir de un respaldo base y WAL archivados.
 
-  - ⏱️ **Duración estimada**: 60 min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 #### [Práctica 4.5. Patroni y prevención de split-brain](Capitulo04/Practica4-5/README.md)
 
@@ -174,7 +174,7 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - **Descripción**: Integrar replicación, Patroni, HAProxy, PgBouncer y respaldos en un simulacro.
 
-  - ⏱️ **Duración estimada**: 60 min.
+  - ⏱️ **Duración estimada**: 50 min.
 
 
 ### Capítulo 5. Programación en PL/pgSQL y Automatización
@@ -183,31 +183,31 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - **Descripción**: Desarrollar functions y procedures en PL/pgSQL aplicados al ciclo de pedidos de la empresa, conservando los datos del capítulo 4.
 
-  - ⏱️ **Duración estimada**: [XX] min.
+  - ⏱️ **Duración estimada**: 50 min.
 
 #### [Práctica 5.2. Manejo de Excepciones, Cursores y Procesamiento de Datos](Capitulo05/Practica5-2/README.md)
 
   - **Descripción**: Aplicar manejo de excepciones, cursores y procesamiento de datos al ciclo de pedidos de la empresa.
 
-  - ⏱️ **Duración estimada**: [XX] min.
+  - ⏱️ **Duración estimada**: 50 min.
 
 #### [Práctica 5.3. Implementación de Triggers y Auditoría Automática](Capitulo05/Practica5-3/README.md)
 
   - **Descripción**: Implementar triggers y auditoría automática sobre el ciclo de pedidos de la empresa.
 
-  - ⏱️ **Duración estimada**: [XX] min.
+  - ⏱️ **Duración estimada**: 50 min.
 
 #### [Práctica 5.4. Control de cambios mediante Event Triggers](Capitulo05/Practica5-4/README.md)
 
   - **Descripción**: Controlar cambios estructurales mediante event triggers en la base del curso.
 
-  - ⏱️ **Duración estimada**: [XX] min.
+  - ⏱️ **Duración estimada**: 45 min.
 
 #### [Práctica 5.5. Implementación de Vistas y Vistas Materializadas para Reportes](Capitulo05/Practica5-5/README.md)
 
   - **Descripción**: Implementar vistas y vistas materializadas para generar reportes reproducibles del ciclo de pedidos.
 
-  - ⏱️ **Duración estimada**: [XX] min.
+  - ⏱️ **Duración estimada**: 60 min.
 
 ---
 

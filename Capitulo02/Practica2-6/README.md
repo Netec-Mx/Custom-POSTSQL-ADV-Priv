@@ -21,7 +21,7 @@ flowchart TD
 ```
 
 ## Duración aproximada
-55 minutos.
+60 minutos.
 
 ## Requisitos y preparación
 - Haber completado el laboratorio de instalación y disponer del servicio `debian-pg` saludable en Docker Compose.
