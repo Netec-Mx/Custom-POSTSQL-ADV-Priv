@@ -235,6 +235,76 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - ⏱️ **Duración estimada**: 60 min.
 
+### Capítulo 7. Seguridad Avanzada y Auditoría
+
+#### [Práctica 7.1. Configuración Segura de PostgreSQL y SSL/TLS](Capitulo07/Practica7-1/README.md)
+
+  - **Descripción**: Configurar autenticación SCRAM-SHA-256, reglas de acceso y conexiones SSL/TLS; comprobar la identidad del servidor y conservar la continuidad de los reportes comerciales.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 7.2. Implementación de Seguridad a Nivel de Fila (RLS)](Capitulo07/Practica7-2/README.md)
+
+  - **Descripción**: Implementar políticas RLS por región sobre los pedidos y clientes del caso Comercial Andina, verificando lecturas, escrituras y aislamiento de información.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 7.3. Auditoría de Actividades mediante pgaudit](Capitulo07/Practica7-3/README.md)
+
+  - **Descripción**: Instalar y activar pgAudit para generar evidencias de lectura, escritura, DDL y administración de roles, distinguiendo auditoría de sesión y de objetos.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 7.4. Gestión Segura de Roles, Permisos y SECURITY DEFINER](Capitulo07/Practica7-4/README.md)
+
+  - **Descripción**: Administrar roles y privilegios mediante mínimo privilegio y delegación controlada, comparando SECURITY INVOKER y SECURITY DEFINER sobre los datos protegidos.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 7.5. Prevención de Inyección SQL en PL/pgSQL](Capitulo07/Practica7-5/README.md)
+
+  - **Descripción**: Construir rutinas PL/pgSQL con SQL dinámico seguro, validación de identificadores y parametrización de valores, conservando las restricciones RLS.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 7.6. Diseño de Controles de Seguridad y Cumplimiento](Capitulo07/Practica7-6/README.md)
+
+  - **Descripción**: Diseñar y evaluar controles técnicos de seguridad y cumplimiento mediante una matriz de riesgos, evidencias reproducibles, cifrado selectivo y verificación de recuperación.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+### Capítulo 8. Particionamiento y Extensiones Especiales
+
+#### [Práctica 8.1. Implementación de Particionamiento Declarativo](Capitulo08/Practica8-1/README.md)
+
+  - **Descripción**: Implementar particionamiento declarativo por fecha, reutilizando los pedidos y clientes protegidos de C7; comprobar enrutamiento, integridad, poda y mantenimiento sin alterar el origen.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 8.2. Integración de Datos mediante postgres_fdw](Capitulo08/Practica8-2/README.md)
+
+  - **Descripción**: Integrar un catálogo y metas regionales mediante postgres_fdw, verificar autenticación TLS, permisos remotos y delegación de filtros, sin crear otra base de datos.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 8.3. Diagnóstico de Rendimiento con pg_stat_statements](Capitulo08/Practica8-3/README.md)
+
+  - **Descripción**: Activar pg_stat_statements preservando pgAudit, generar carga analítica controlada y comparar métricas por intervalos para priorizar consultas.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 8.4. Diseño de un Data Warehouse en PostgreSQL](Capitulo08/Practica8-4/README.md)
+
+  - **Descripción**: Diseñar un Data Warehouse dimensional al grano de pedido, cargar dimensiones y hechos desde C8.1 y metas desde FDW, conciliando integridad, exactitud y trazabilidad.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 8.5. Optimización de Consultas Analíticas e Indicadores](Capitulo08/Practica8-5/README.md)
+
+  - **Descripción**: Optimizar reportes históricos y publicar indicadores agregados con medición reproducible, conciliación, control de frescura y permisos de consumo.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
 ---
 
 ## 📬 **Contacto y más información**
