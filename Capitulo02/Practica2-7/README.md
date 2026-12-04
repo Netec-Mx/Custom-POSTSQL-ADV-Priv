@@ -1,6 +1,6 @@
 # Práctica 2.7. Simulación de recuperación ante desastres
 
-**[⬅️ Anterior](../Practica2-6/README.md)** | **[Lista general 🗂️](../README.md)** | **[Siguiente ➡️](../../Capitulo03/Practica3-1.md)**
+**[⬅️ Anterior](../Practica2-6/README.md)** | **[Lista general 🗂️](../README.md)** | **[Siguiente ➡️](../../Capitulo03/Practica3-1/README.md)**
 
 ## Objetivo de la práctica
 - Definir RPO y RTO en un escenario de interrupción.
@@ -98,4 +98,4 @@ DROP SCHEMA IF EXISTS lab_dr CASCADE;
 - [PostgreSQL 18: Continuous Archiving and PITR](https://www.postgresql.org/docs/18/continuous-archiving.html)
 - [PostgreSQL 18: pg_restore](https://www.postgresql.org/docs/18/app-pgrestore.html)
 
-**[⬅️ Anterior](../Practica2-6/README.md)** | **[Lista general 🗂️](../README.md)** | **[Siguiente ➡️](../Practica2-8/README.md)**
+**[⬅️ Anterior](../Practica2-6/README.md)** | **[Lista general 🗂️](../README.md)** | **[Siguiente ➡️](../../Capitulo03/Practica3-1/README.md)**
