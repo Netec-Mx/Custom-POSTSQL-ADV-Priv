@@ -305,6 +305,32 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - ⏱️ **Duración estimada**: 60 min.
 
+### Capítulo 9. Monitoreo y Diagnóstico Proactivo
+
+#### [Práctica 9.1. Monitoreo Operativo mediante Vistas de Catálogo](Capitulo09/Practica9-1/README.md)
+
+  - **Descripción**: Consultar vistas del motor, medir actividad por intervalos, identificar esperas y evaluar el mantenimiento y la frescura del DW sin modificar datos comerciales.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 9.2. Diagnóstico de Problemas mediante Logs PostgreSQL](Capitulo09/Practica9-2/README.md)
+
+  - **Descripción**: Localizar los registros reales del clúster, generar eventos controlados, correlacionar errores y latencias y preparar una captura reproducible para pgBadger sin desactivar pgAudit ni modificar datos comerciales.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 9.3. Generación de Reportes con pgBadger](Capitulo09/Practica9-3/README.md)
+
+  - **Descripción**: Instalar pgBadger, procesar la captura real de 9.2, visualizar un reporte HTML y relacionar sus métricas con las estadísticas y la frescura del DW, considerando la cobertura y limitaciones del log.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 9.4. Implementación de Dashboards de Monitoreo](Capitulo09/Practica9-4/README.md)
+
+  - **Descripción**: Desplegar PostgreSQL Exporter, Prometheus y Grafana, validar la cadena de recolección y construir un tablero operativo que combine métricas del motor con la frescura del DW de 8.5, mediante identidades de mínimo privilegio y TLS verificado.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
 ---
 
 ## 📬 **Contacto y más información**
