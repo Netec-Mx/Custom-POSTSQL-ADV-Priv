@@ -1,0 +1,8 @@
+.env
+*.dump
+*.backup
+*.pbix
+*.user.toml
+liquibase.local.properties
+flyway.local.conf
+evidencias/
