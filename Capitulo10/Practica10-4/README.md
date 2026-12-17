@@ -68,7 +68,7 @@ El error de división es intencional. `rollback_ok=1` demuestra que la tabla neg
 
 ### Tarea 4. Integración continua opcional con GitHub Actions
 
-Revisar [ci.yml](../recursos/.github/workflows/ci.yml). Usa PostgreSQL 18 desechable, no accede a `lab_storage` del equipo y no requiere cargar el DW. La contraseña del YAML solo pertenece al contenedor efímero de CI. En un repositorio GitHub autorizado, publicar el código y comprobar la pestaña Actions. No publicar datos, capturas sensibles ni archivos PBIX. No hay despliegue remoto automático a PROD. La ruta local ya constituye la prueba de la tubería y no requiere cuenta externa.
+Revisar [ci.yml](https://github.com/Netec-Mx/Custom-POSTSQL-ADV-Priv/blob/main/Capitulo10/recursos/.github/workflows/ci.yml). Usa PostgreSQL 18 desechable, no accede a `lab_storage` del equipo y no requiere cargar el DW. La contraseña del YAML solo pertenece al contenedor efímero de CI. En un repositorio GitHub autorizado, publicar el código y comprobar la pestaña Actions. No publicar datos, capturas sensibles ni archivos PBIX. No hay despliegue remoto automático a PROD. La ruta local ya constituye la prueba de la tubería y no requiere cuenta externa.
 
 ```powershell
 git add sql/04_release.sql sql/05_test.sql .github/workflows/ci.yml
