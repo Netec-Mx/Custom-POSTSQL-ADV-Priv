@@ -3,7 +3,7 @@
 
 **Netec · PostgreSQL Avanzado · El Salvador**
 
-[⬅️ Anterior](../Practica9-3/README.md) · [Índice](../README.md) · [Siguiente ➡️](../README.md#consolidación-y-ejercicio-integrador)
+[⬅️ Anterior](../Practica9-3/README.md) · [Índice](../README.md) · [Siguiente · Práctica 10.1 ➡️](../../Capitulo10/Practica10-1/README.md)
 
 ## Objetivo
 
@@ -572,6 +572,6 @@ Docker, Inc. (s. f.-a). *Bridge network driver*. https://docs.docker.com/engine/
 
 Docker, Inc. (s. f.-b). *Volumes*. https://docs.docker.com/engine/storage/volumes/
 
-[⬅️ Anterior](../Practica9-3/README.md) · [Índice](../README.md) · [Siguiente ➡️](../README.md#consolidación-y-ejercicio-integrador)
+[⬅️ Anterior](../Practica9-3/README.md) · [Índice](../README.md) · [Siguiente · Práctica 10.1 ➡️](../../Capitulo10/Practica10-1/README.md)
 
 <!-- {% endraw %} -->

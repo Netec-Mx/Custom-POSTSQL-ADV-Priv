@@ -331,6 +331,38 @@ Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia pr
 
   - ⏱️ **Duración estimada**: 60 min.
 
+### Capítulo 10. Automatización, DevOps y Gestión de Cambios
+
+#### [Práctica 10.1. Versionamiento de Objetos PostgreSQL con Git](Capitulo10/Practica10-1/README.md)
+
+  - **Descripción**: Versionar el contrato de datos de ventas y conectarlo a Power BI Desktop.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 10.2. Automatización de Migraciones con Liquibase](Capitulo10/Practica10-2/README.md)
+
+  - **Descripción**: Aplicar y verificar dos changesets con Liquibase sin repetirlos.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 10.3. Gestión de Migraciones con Flyway](Capitulo10/Practica10-3/README.md)
+
+  - **Descripción**: Aplicar migraciones SQL versionadas con Flyway y consolidar ambos historiales en Power BI.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 10.4. Diseño de una Tubería CI/CD para PostgreSQL](Capitulo10/Practica10-4/README.md)
+
+  - **Descripción**: Automatizar una entrega SQL y comprobar que un fallo detiene la ejecución y revierte la transacción.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
+#### [Práctica 10.5. Simulación de Despliegue Controlado entre DEV, QA y PROD](Capitulo10/Practica10-5/README.md)
+
+  - **Descripción**: Promover la versión de forma controlada y construir dos páginas de informe en Power BI Desktop.
+
+  - ⏱️ **Duración estimada**: 60 min.
+
 ---
 
 ## 📬 **Contacto y más información**

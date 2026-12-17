@@ -1,0 +1,34 @@
+name: CI PostgreSQL
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: ci_only_demo
+          POSTGRES_DB: lab_storage
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d lab_storage"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: postgres
+      PGDATABASE: lab_storage
+      PGPASSWORD: ci_only_demo
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y postgresql-client
+      - run: psql -X -v ON_ERROR_STOP=1 -f sql/02_control.sql
+      - run: >-
+          psql -X -v ON_ERROR_STOP=1 -1 -v destino=lab_c10_dev -v ambiente=DEV
+          -f sql/04_release.sql -f sql/05_test.sql
+      - name: Verify negative test rolls back
+        run: |
+          if psql -X -v ON_ERROR_STOP=1 -1 -v destino=lab_c10_ci_negativa -v ambiente=DEV -f sql/04_release.sql -c 'SELECT 1/0;'; then exit 1; fi
+          psql -X -v ON_ERROR_STOP=1 -c "SELECT 1 / (to_regclass('lab_c10_ci_negativa.version_app') IS NULL)::int;"
